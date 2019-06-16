@@ -1,8 +1,8 @@
 TendorFlow
 - data flow graphs \
   : node(수학적 연산들) + edge(다차원의 데이터 배열)
-- python 언어로 구성 \
-- tensorflow 설치 및 버전확인 \
+- python 언어로 구성
+- tensorflow 설치 및 버전확인
 - tensor 실습 \
   : tf.constant() => value 생성 ex> tf.constant(4.0) \
     tf.add(node1, node2) 
