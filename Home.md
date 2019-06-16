@@ -14,7 +14,7 @@ TendorFlow
     	adder_node = a + b
         sess.run(adder_node, feed_dict={a:[1,2], b[4,3]})
 - tensor ranks
-  : 0 rank - Scalar(s=43)
-    1 rank - Vector(v=[2,3,4])
-    2 rank - Matrix(m=[ [1,2],[3,4] ])
-    3 rank - 3-Tensor(t=[[[1],[2]],[[3],[4] 
+  : 0 rank - Scalar(s=43) \
+    1 rank - Vector(v=[2,3,4]) \
+    2 rank - Matrix(m=[ [1,2],[3,4] ]) \
+    3 rank - 3-Tensor(t=[[[1],[2]],[[3],[4] \
